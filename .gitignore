@@ -1,0 +1,16 @@
+.DS_Store
+node_modules/
+.dual-agent/
+.dual-agent.bak-20261119/
+*.tgz
+__pycache__/
+*.pyc
+# 本机私有配置（含本地路径，不进公开仓）
+.mcp.json
+.cline/mcp_settings.json
+.cursor/mcp.json
+.github/copilot-mcp.json
+.trae/mcp.json
+# RLL 工具生成的会话态/发布元数据（ralph-lisa sync 可再生）
+.rll/progress/
+.rll/.*

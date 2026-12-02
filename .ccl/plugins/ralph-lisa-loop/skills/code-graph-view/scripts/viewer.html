@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>代码图谱 · 局部关系查看器</title><style>/* VIEWER_CSS */</style></head>
+<body>
+<header><div><span class="eyebrow">CODE MAP</span><h1>代码图谱</h1></div><button id="reset">重置视图</button></header>
+<p id="freshness" class="notice"></p>
+<label for="dataset">查看数据</label><select id="dataset"><option value="static">静态代码</option><option value="coverage">历史测试覆盖</option></select>
+<p id="coverage-status" class="notice" aria-live="polite"></p>
+<main><aside>
+<label for="search">搜索名称、文件路径或节点 ID</label><input id="search" type="search" placeholder="例如 cmdSubmitRalph 或 codebase-navigation">
+<p id="search-count" class="muted" aria-live="polite"></p><div id="results" class="results"></div>
+<h2>显示范围</h2>
+<label for="kind">节点种类</label><select id="kind"><option value="all">全部种类</option></select>
+<label for="mode">视图</label><select id="mode"><option value="neighbors">相关节点与关系</option><option value="calls">有向调用链</option></select>
+<label for="direction">展开方向</label><select id="direction"><option value="out">出边：它指向谁</option><option value="in">入边：谁指向它</option><option value="both">双向</option></select>
+<label for="hops">展开深度</label><select id="hops"><option value="1">1 跳</option><option value="2">2 跳</option><option value="3">3 跳</option></select>
+<label for="relation">关系种类</label><select id="relation"><option value="all">全部关系</option></select>
+<div id="call-controls" hidden><label class="check"><input type="checkbox" id="indirect">包含间接调用（静态推断）</label>
+<label for="target-search">可选：搜索调用链终点</label><input id="target-search" type="search" placeholder="选择终点后查找最短有向路径">
+<div id="targets" class="results"></div><p id="target-label"></p><button id="clear-target">清除终点</button>
+<p class="muted">默认只沿 calls 出边。指定终点后，在当前种类筛选内搜索完整静态调用图，不受展开跳数限制。</p></div>
+</aside><section class="workspace">
+<div id="overview"></div><div id="details"></div>
+<p id="scope" aria-live="polite"></p><p id="scope-detail" class="muted"></p><p id="cycles" class="notice"></p>
+<div id="canvas"><svg id="graph" role="img" aria-label="当前筛选的有向关系图"></svg></div>
+<h2>当前显示的关系</h2><p id="relation-help" class="muted">箭头表示 source → target；红色表示当前子图中的环。环可能是合法递归，不等于运行时死循环。选中节点不受种类筛选隐藏。</p><div id="edges"></div>
+</section></main>
+<footer>本地静态快照 · 最多绘制 100 个节点 / 250 条关系 · 不代表运行轨迹；未显示、未提取或动态派发的关系不能据此判定不存在。</footer>
+<script id="graph-data" type="application/json">/* GRAPH_DATA */</script><script>/* VIEWER_JS */</script>
+</body></html>

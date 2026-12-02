@@ -1,0 +1,531 @@
+{
+  "schema_version": 1,
+  "files": {
+    "agent-e2e/SKILL.md": "cf32195de2d6f35ec340dc564779ddaa7d78f8289937cc4f9763e288afdcbe2e",
+    "agent-e2e/agent-e2e-definition.md": "d84ba72ec199fa723f35ab61285d2fb95a714cbc2f51f5f847217de21ad794fd",
+    "agent-e2e/examples/codex-native/README.md": "f2a5cb9b32fb717ea2c40be98fcb08be38e1e03f69bfdf9e19541a0609988f8e",
+    "agent-e2e/examples/codex-native/adapter.mjs": "432882a42c432128d3b2027a3792cc79e8236e49a7d31013fe0c8058690c6e75",
+    "agent-e2e/examples/codex-native/host.mjs": "2059b059d2b334b89fc7fe93137bcd9cde73f8b56dc485f7bf4ddbff7e8a0c3a",
+    "agent-e2e/examples/codex-native/normalize.mjs": "e3beffb571fea33bf396c0eb519c853089d435174f743b78eb1d2233cea84636",
+    "backend-switching/SKILL.md": "f77905111fb299980a46bebc9b9a1ec24dff4f7e448ebd77e72f0882cc5ef2a3",
+    "baseline-flow/SKILL.md": "961c0aab2c730d14c30165b17b2ca11ce8f06e2707cb39c968c982fb2bbac62c",
+    "change-must-test/SKILL.md": "0ab61db688104c4a6411b887efad430bb904154510318d76bbe1acc1fa326f85",
+    "check-turn/SKILL.md": "e3969a88749eadf40c74bac8f66cf5bde4eb5f74db247a4a72402c62142fea3e",
+    "closeout-scope/SKILL.md": "24307edfb1c7d5d824fb10aaf1b2241118be50225e3a98c38663b1148367c348",
+    "code-graph-view/SKILL.md": "93ae0a6671eb9522c28942b2e03e36e7698c72baf9e2da43a8a7f45f9f184774",
+    "code-graph-view/scripts/link-views.py": "f2314bf71d8f122d9e84b0a1941d232f882d6f4a67337d78173f1ec1c442f8ad",
+    "code-graph-view/scripts/render.py": "c2521d240298bc8a3ecc57d52b2a8bd54b6f3cfc84d26c4d1f28d04b1fa9e0ab",
+    "code-graph-view/scripts/viewer.css": "d30433c7bb49a1c68b44004c24729e7aa5643d458f0e6382e7b7a27467e09435",
+    "code-graph-view/scripts/viewer.html": "a8b625b44b577124d00e4808d5e37f8abe547cf1b4f119c72e0a04b239c640ed",
+    "code-graph-view/scripts/viewer.js": "a355c18b7242819b64bf6e18dd20920584bdd08715bd9b357aa114e5185e7873",
+    "codebase-navigation/SKILL.md": "7efc28b4ad7bbc8561b0c51c85f251d9d9a2ec20d02e79020eddae6dfc61b1a8",
+    "collab-governance/SKILL.md": "1f1178e11f01402430df214b6d34f66ce5c8a83cc18789596c489842c29e39ca",
+    "complexity-judge/SKILL.md": "a19469357e5e36a7ed8b42ed35e790388a0b60e19c4615b6e6c490d6d577bc51",
+    "console-test/SKILL.md": "dbeed0f1bb82543f10584280f79b84c00503221001f7a645191b74696a7859f9",
+    "console-test/scripts/capture.sh": "d74de80f50b393eae3bf773a445e7d8ecffed1c9a4b82ccaca27f8c3ff08ddf3",
+    "coverage-cadence/SKILL.md": "b3fe483c677233fdc0de4461e1ec531f4ece06fed70729b7a4035b8f78f456a5",
+    "daemon-test/SKILL.md": "1933d7da2fc2b736f84bfd837cc1c9e301d7fec58b732eb2b7a9bbfb76dbd0fa",
+    "daemon-test/references/rll-example.md": "8513f0a25e6cc15f35ec72d6bfa14084f96b2d9ef1881af0d52979b26669e396",
+    "daemon-test/scripts/rll-lifecycle.mjs": "26bcc03f68b925bde33d5b44f54f627b01b7bd1809660fcb2ca507f0063f11a5",
+    "delivery-docs/SKILL.md": "cbf292009ccdc8c81d313dec9ccdd0c6bb3dc279cf28bf763326914cb6a5f544",
+    "desktop-test/SKILL.md": "c5c6a576952712a411f1452c16ea336b0810b4d62a78232743b56d7036d03217",
+    "desktop-test/examples/margay-native-attachment.mjs": "ea470bb7c27f40538b9700f99d7ee5a41087fe568e1a3eb60ee7d8ad64b57d2d",
+    "desktop-test/examples/margay-ui.md": "ed5228f0d80de7a0bc2b31572b1d5054dcfb818aa078ee22ba49469aec325158",
+    "desktop-test/examples/margay-ui.mjs": "d7684dd413de5df8a40efa5e30df0361fb8ed35fb45dcd64bc5c306f599984e0",
+    "desktop-test/examples/workbuddy-message.md": "fbfac33e75bebdb2bfa4d0018c978147552c831d86903924086b4ed464589c62",
+    "desktop-test/examples/workbuddy-message.mjs": "2de409e56ba84fbbdca1627661df8a5288d7f1f349a6b369bd6717ad4fdd2476",
+    "desktop-test/references/attachments.md": "bec0a7a1186c4c5c53c0568c3c6e5429ca14632a3c145d1af3364e9f069194e2",
+    "desktop-test/references/electron.md": "4dcd8442906e38574c6b09f79cead6a5cd38d007d9ddf89cad0e540bc4172298",
+    "desktop-test/references/licenses/agent-browser-LICENSE": "014bb31e83d5c2e76aea1cc6e82217346ab41362f32cb355ad0f5c10aa0aeaff",
+    "desktop-test/references/licenses/peekaboo-LICENSE": "62316704df7426e5a79d2827ff8aca36e9abb3a73b8e68557030749ebefec667",
+    "desktop-test/references/macos.md": "c1e8dd274dc696accfd7b68d4769dc3ec5c70d059af73208885012dc58b113f0",
+    "desktop-test/references/message.md": "c4db0f78206815d7b7af7aa5a98247f228bb4b72f9fea503778b81a872600643",
+    "desktop-test/references/products.md": "4e89952e16060f4b8e55b8a9709f3945674358a49f5842f331d05fc46e5cbf92",
+    "desktop-test/references/upstream.md": "26b2f788ed79af9c022fabe64ba35834e884544c8fa84e5c61f79f42d7fd388e",
+    "destructive-guard/SKILL.md": "46f75f173ab290903e20f94bf490b3e5070c907fe29d5f4457b931fba0ad494c",
+    "dev-tracker/SKILL.md": "ae4a56821b1d9dd607de46b423fb5d6967b09a10fb855a502db4af68ea7e6474",
+    "dev-tracker/scripts/README.md": "8a5fddfafa811f2c66ef718eb3066769ab4c0533927044e1df2768a0e9aa027c",
+    "dev-tracker/scripts/app.js": "380973b2e2b7b233b6f129a83d9713767b7f4f20d50c89dfeb8ae3ee3fe8676a",
+    "dev-tracker/scripts/fde_graph.py": "0096d6758ee9c01e3fbeefbed2860e14a2c6796d4b6db85b35406f8f309667aa",
+    "dev-tracker/scripts/fde_navigation.py": "4d64b7694ee52fe12d38860ac3d843c23043e16cab5087226ad9420483d8c5db",
+    "dev-tracker/scripts/fde_runtime.py": "5d6ab4d930a8a4c3b4a7c8e7bff927abc8beef06522f643cb2c35079a981b35e",
+    "dev-tracker/scripts/graphify-code.py": "8304a316a41a4ffc444b0e04993c662ae40abf310e0c440b3120fb3c32cd487a",
+    "dev-tracker/scripts/index.html": "05d8eee225c82955a75acab156ad3c4090b321ea715d5a43a1c1a5543533cff7",
+    "dev-tracker/scripts/run_tests.py": "09a0fd4b22a412dd2110d2024f234d8adf5f1e1231325119fb776852666bb563",
+    "dev-tracker/scripts/style.css": "81eee8ec270465684a472a139918c54cb84d13819bcbef3cb678a196e48c4f37",
+    "dev-tracker/scripts/test_fde_experience.py": "f6ecf621c67b4db620305fd12a4445e532ffd94a025d212fc0862486c8cea23b",
+    "dev-tracker/scripts/test_fde_observation.py": "3aff309ac822d7980c6b3d23aa8aa03c083ddcb60e7ce5a7e35945624e4a7ea2",
+    "dev-tracker/scripts/test_fde_runtime.py": "4a5d8fb1bba60b20ba3be57b20fec243b9722de1ee1c59857c93454475295cc0",
+    "dev-tracker/scripts/test_tracker.py": "abb2aa86b5781c8232823e1badda0c9fd9b14b856214dc0d9e8d534f54221be1",
+    "dev-tracker/scripts/tracker.py": "e85a4f541b14cdb8ee79850ee08929c16d9a8d33b96505497d9119b7ca5c95b7",
+    "diagnostic-triage/SKILL.md": "8f940b6a8f46fa2a187821f803ad2a817b073e27fa5d9fdb67f4f3448a85fdd9",
+    "docs-publisher/SKILL.md": "27341156ebb37377da320b86e02fcda63ce295693410f32710b05ae527177947",
+    "exec-report/SKILL.md": "d1403bafb8b91de80e947ed50a2325239c07ba4a723567da161f1d19960bd307",
+    "fde-discovery/SKILL.md": "6f1557772964477754fb73b2dbc701e9e2c7228f218fbc285ee1cfd9ec049b5e",
+    "fde-discovery/references/understanding.md": "80732193c75f0e93e1ec9eb84b2f752741457fc7427e940afda8615e110026b5",
+    "fde-field-validation/SKILL.md": "3c00b106424b57031bbbf761694a04b71ee2581771018517411221aee16ab5f9",
+    "fde-field-validation/references/observations.md": "11ea3df42809e4e83f3d408b1b4c05ecbad9885317b90eb9d706d718f9bb3ca5",
+    "fde-project-memory/SKILL.md": "405474c6a2a31e91f4e13674680cf1d1b17b9604c60adf875c24860006b53d53",
+    "fde-project-memory/references/materials.md": "bc6707a614b834affaea266d77ff1b84be48e275c166de32180e95f8d4b7d0ab",
+    "fde-project-memory/references/relations.md": "a32d8a7e18d1540c1f6824af7f0abadb30cfe5f32654238938812a4b3cda67d2",
+    "fde-runtime-improvement/SKILL.md": "16d00138af5b4949d654d64f14609310dde04f04e9b00a3c89299f08777f6354",
+    "fde-runtime-improvement/references/consumer.md": "f5b0f4b8efa7315008ee7622ae524e48d6935430641a042e3f22eacb280b3913",
+    "fde-runtime-improvement/references/observation.md": "cd17818781d372399b7f43fa02178149c294f18ea2efb1d266f5159f5c65f24b",
+    "gh-issue-file/SKILL.md": "dd1c66ee2db5f210afa4648d53eafea27740f93bda32fba20aa9be8032768f41",
+    "gh-issue-task-consumer/SKILL.md": "af3ad3867316d57d5c77eee26a338858281a21be49f9b9606da1a6bf5784f0f6",
+    "gh-issue-triage/SKILL.md": "b20ba7cdc057f81fbae121d0167f6f3ca0d5c49f450336ccc76f29301ed41111",
+    "guided-acceptance/SKILL.md": "1a0299a155c821aa29935cc0f41ac0f6fe80e794d349c274a9ad9765c7854a2c",
+    "guided-acceptance/references/decisions.md": "4502ee0621d9b3d71b0d5900fffe411658e871b09d07f9f7652c159e6150207b",
+    "guided-acceptance/references/local-interface.md": "92a6a7e16b71370f39c69414acd051504e54e535b1f372b27d786904d89cad23",
+    "hc-test/SKILL.md": "b0dd5d283f8824fb5296d954af814d5d4071a46720fb326b43d0ba589cff23dc",
+    "impl-coverage/SKILL.md": "893b684f03190269a62c4877719a1971f9a30547cd137639060dfc81b0b7f101",
+    "inbound-pipeline/SKILL.md": "14a0317be117675e3a87a9c9055f5f958e1bc28e47091d2c92373f646f83fe67",
+    "inbound-reply/SKILL.md": "1c1d325a29c0710741051834ad5c7ca45f7d0ea6e89ab0f653d8fe3107add194",
+    "inbound-transport/SKILL.md": "6f0881b544136f8605f44f3043af5b07806f8e993cce57e62c007f2d453f1b60",
+    "lark-inbound/SKILL.md": "67ebe8e85ac5e24b05e9363ff260f1bacba49fb027739220f15373ab3f97e748",
+    "lisa-review/SKILL.md": "4ba658b22e3e447583643cd127a8ef8e3ee350fa01ae5af147ef00145b3f0de2",
+    "negative-scope-recovery/SKILL.md": "c4ae57bf3bd2565d1ab353f1dcfd6f422ad1d5602d6e5e841adda0b4d07ef00c",
+    "next-step/SKILL.md": "cf1bb34224a071c1bbfc3dc2adefc17a3ab56465ca8b033585febabdc5c95ff0",
+    "on-track-review/SKILL.md": "8a88bac1b1121c18550dff33c0572c2646c2c088e5b2ed1e9096f74d7cdba923",
+    "outbound-review/SKILL.md": "46060236cfed5c77e5d0b629a51ccb235e2e42f3f5e63fd58a0ac7a90f44a5b7",
+    "outgoing-content-review/SKILL.md": "7e03a80f89c99db8a34ccd7aaea802889be05ec7f25a3013daa431c2d5c801fd",
+    "playwright-test/SKILL.md": "d4ee7d3a1d0aa7714ec946b622e7948ece0ade0873e9a2775eaafdfe0d43cef9",
+    "prior-conclusions/SKILL.md": "4e49920f3cdcc3ec5981bb9a9281a3cabe3183f1640fbd4f56bde1e28c307f92",
+    "ralph-lisa-loop/SKILL.md": "53fbccb7743b08d59f8e83cd5ec4b276d213647fe18430c83142e4a23cc2227d",
+    "read-review/SKILL.md": "8592bacd46ec0c871a804cc5ce4e17373c1a823ba67f3ab94574dfa7ff98b3fd",
+    "release-migration/SKILL.md": "c80f438587f94fe1e7a6b8802dd1198c71098d9af3c860cccb9f20d546bf0609",
+    "release-migration/references/release-docs.md": "352b606e0a8d3af89fd8807d979f465610a873f0173d567f985d27b3adee2d47",
+    "remote-interaction/SKILL.md": "a3ad07bb4c0ac1dec155bc4c83f2a656f6604177978c79d38d6f661254d08ed0",
+    "root-cause-debugging/SKILL.md": "300c76f491d50a075b39e9cd92f63398af4f37dffaeec837e66254d1fb2cc308",
+    "security-dependency-review/SKILL.md": "9c013adb4c0b4c42ddcdf859f604c2d7fa34fb0868a2f109f20201d026a4d428",
+    "skill-authoring/SKILL.md": "9451d10001de25f777f3c5c06d17736764af5dc1af660ad4a521a0570e3bc02d",
+    "skill-authoring/references/data-access-and-flows.md": "bcc77f3c5f97222385bfe2967a8a81449f01dadb590e8ea6ff5d4eb10c884ac9",
+    "skill-review/SKILL.md": "90f524784d0e88c9a14e121534b8e4da83d220ebb6ce21331b490d3a144be92b",
+    "skill-review/references/expected-observations.json": "812e3fec19adeba6a24be5a51e99961165e603665338a309c8ab183a5a9af8cf",
+    "skill-review/references/forward-cases.json": "954aaa75ae1c85ca599587875733f591bc6db2f2fe6ec5ece60bf05d98dfb327",
+    "skill-review/references/forward-evaluation.md": "0fa5cdb0cbdd326f6e99cf0417fddaf43c086a498e8587b4ff27bfd8e44f8546",
+    "solution-design/SKILL.md": "90f4ce2477eaeaa30f8cc54c6c12324800b64b5e85138659055755b2f8624956",
+    "stack-performance/SKILL.md": "3d043ed974b1ccf550a694a8bb5dcd15c61707fa4aaa74dd8c71efb3d7e90df7",
+    "stack-performance/examples/codex-host.mjs": "7fc69ebc57fc88610844c336ba4b28cbc3dd8055bc0649dfae61f76e0f9b265b",
+    "stack-performance/examples/verified-file.mjs": "e8be8f0f0261d506a5f0b42e48599aa10df7f83b57a1ad894a3700ba1ffea2bc",
+    "stack-performance/references/measurement.md": "b3d240e1dfc5ebf9734a4d24f3b38222f188c77cdd48ce9bbf4bfb424495fd53",
+    "stack-performance/references/sources.md": "ab71d261761366209145f3c15759814fa1492ee98c9d8edf551eaa9513535e35",
+    "stack-performance/references/task-latency.md": "def5aad3199345a6bbdd53a5dbecf1e8ce8720f7e64e7fba9c0e934ad38f496a",
+    "stack-performance/scripts/performance.mjs": "211e7ec423905d4697caf65d5ab22b8938b60cedd3c9708537c42511ddbe0aaa",
+    "submit-work/SKILL.md": "72d72d13ef7dd6b4dae2e74dc35e62bda456cd1a7ee68c344d1511ccdd200e98",
+    "task-intake/SKILL.md": "b3f4d0c80a284aa38ba1dd39f9aa7676658395e17b5adb5ea2d57cbe21cdc520",
+    "test-case-authoring/SKILL.md": "800a52c9b72f9955b7238307c1371f62d2ee4426f5f2f2f296f9860a03a1d6c4",
+    "test-exec-evidence/SKILL.md": "b34b79458518a400360f594e36bac31edf74d491069692cec33c38d4e31069bb",
+    "test-plan-authoring/SKILL.md": "5ba7578df05cb521e7af0a86587ccef8704fe91940cf0cd3a2c766698a52a1d0",
+    "test-plan-authoring/acceptance-recording.md": "06851ac21756bff4a48951651718217b5901e4d4025c18e270f6e125832c0d88",
+    "test-plan-report/SKILL.md": "163f0ef48019ad6cdac5a1b2f726431a56f8d791a8f77acf541b2bd4c307a258",
+    "test-report-webapp/SKILL.md": "3479c79e17c16dc1d5fb05cd0348aa18d962d8c55926a1171ae8642877541baf",
+    "test-review/SKILL.md": "dc3dd1be5fc0479e68c41d6a34432c17201301f0bfe7fedba08535669fa060a4",
+    "test-review/example/.dual-agent/auto-tdd-plan-test-review-demo.json": "73a2ce4b63c8e76c025958d2e72d7de5906470722bc57298ca266d3146988901",
+    "test-review/example/.dual-agent/test-execution-log.jsonl": "81703e3a79f2e3408930a73640338b04c6a98168267ba8892ced8d52f98528a6",
+    "test-review/example/.dual-agent/test-reports/test-review-demo/run-1.json": "634dcee9793b07a39f33a676e8c326ba3bba99f13176857eb8ba607ad3bb4312",
+    "test-review/example/README.md": "ed386703afa7a3198590fc5bf0628ed0ce5c43d7fc947b076cf8e7f36cc8dae1",
+    "testharness-reliability/SKILL.md": "5615239280f7a94891bc9fd7fe49c7d47114cca2041c20dfc83675b32f0df6f1",
+    "view-status/SKILL.md": "5de312e2957960fc0c4f1519011ffb6e7ced7a4c7e2654e4a58133f5abdebab8",
+    "waste-review/SKILL.md": "b48c6d3ee524d65512eee5dd5da2762ebe0562c72dea71de22279afad0e314ba",
+    "wezterm-test/SKILL.md": "0e4ec086f4734be10129926ad40a92ec67376bad716886efa4f839f09fdf6621",
+    "wezterm-test/references/observations.md": "ad9bde3a9c94e46dd13d49715eec011182f5316e8935af9eabf9633cc07d457c",
+    "workspace-isolation/SKILL.md": "835f6a7f4cf04a270bae290ef035bfa53745a909d0ae47ff138621acac79a215",
+    "xplatform-smoke/SKILL.md": "a2e7ba1c1382ab630f045f9d9e5b231d04b0ea259b65d7c96cd3b7925f06bc91"
+  },
+  "history": {
+    "agent-e2e/SKILL.md": [
+      "cf32195de2d6f35ec340dc564779ddaa7d78f8289937cc4f9763e288afdcbe2e"
+    ],
+    "agent-e2e/agent-e2e-definition.md": [
+      "d84ba72ec199fa723f35ab61285d2fb95a714cbc2f51f5f847217de21ad794fd"
+    ],
+    "agent-e2e/examples/codex-native/README.md": [
+      "f2a5cb9b32fb717ea2c40be98fcb08be38e1e03f69bfdf9e19541a0609988f8e"
+    ],
+    "agent-e2e/examples/codex-native/adapter.mjs": [
+      "432882a42c432128d3b2027a3792cc79e8236e49a7d31013fe0c8058690c6e75"
+    ],
+    "agent-e2e/examples/codex-native/host.mjs": [
+      "2059b059d2b334b89fc7fe93137bcd9cde73f8b56dc485f7bf4ddbff7e8a0c3a"
+    ],
+    "agent-e2e/examples/codex-native/normalize.mjs": [
+      "e3beffb571fea33bf396c0eb519c853089d435174f743b78eb1d2233cea84636"
+    ],
+    "backend-switching/SKILL.md": [
+      "f77905111fb299980a46bebc9b9a1ec24dff4f7e448ebd77e72f0882cc5ef2a3"
+    ],
+    "baseline-flow/SKILL.md": [
+      "961c0aab2c730d14c30165b17b2ca11ce8f06e2707cb39c968c982fb2bbac62c"
+    ],
+    "change-must-test/SKILL.md": [
+      "0ab61db688104c4a6411b887efad430bb904154510318d76bbe1acc1fa326f85"
+    ],
+    "check-turn/SKILL.md": [
+      "e3969a88749eadf40c74bac8f66cf5bde4eb5f74db247a4a72402c62142fea3e"
+    ],
+    "closeout-scope/SKILL.md": [
+      "24307edfb1c7d5d824fb10aaf1b2241118be50225e3a98c38663b1148367c348"
+    ],
+    "code-graph-view/SKILL.md": [
+      "93ae0a6671eb9522c28942b2e03e36e7698c72baf9e2da43a8a7f45f9f184774"
+    ],
+    "code-graph-view/scripts/link-views.py": [
+      "f2314bf71d8f122d9e84b0a1941d232f882d6f4a67337d78173f1ec1c442f8ad"
+    ],
+    "code-graph-view/scripts/render.py": [
+      "c2521d240298bc8a3ecc57d52b2a8bd54b6f3cfc84d26c4d1f28d04b1fa9e0ab"
+    ],
+    "code-graph-view/scripts/viewer.css": [
+      "d30433c7bb49a1c68b44004c24729e7aa5643d458f0e6382e7b7a27467e09435"
+    ],
+    "code-graph-view/scripts/viewer.html": [
+      "a8b625b44b577124d00e4808d5e37f8abe547cf1b4f119c72e0a04b239c640ed"
+    ],
+    "code-graph-view/scripts/viewer.js": [
+      "a355c18b7242819b64bf6e18dd20920584bdd08715bd9b357aa114e5185e7873"
+    ],
+    "codebase-navigation/SKILL.md": [
+      "7efc28b4ad7bbc8561b0c51c85f251d9d9a2ec20d02e79020eddae6dfc61b1a8"
+    ],
+    "collab-governance/SKILL.md": [
+      "1f1178e11f01402430df214b6d34f66ce5c8a83cc18789596c489842c29e39ca"
+    ],
+    "complexity-judge/SKILL.md": [
+      "a19469357e5e36a7ed8b42ed35e790388a0b60e19c4615b6e6c490d6d577bc51"
+    ],
+    "console-test/SKILL.md": [
+      "dbeed0f1bb82543f10584280f79b84c00503221001f7a645191b74696a7859f9"
+    ],
+    "console-test/scripts/capture.sh": [
+      "d74de80f50b393eae3bf773a445e7d8ecffed1c9a4b82ccaca27f8c3ff08ddf3"
+    ],
+    "coverage-cadence/SKILL.md": [
+      "b3fe483c677233fdc0de4461e1ec531f4ece06fed70729b7a4035b8f78f456a5"
+    ],
+    "daemon-test/SKILL.md": [
+      "1933d7da2fc2b736f84bfd837cc1c9e301d7fec58b732eb2b7a9bbfb76dbd0fa"
+    ],
+    "daemon-test/references/rll-example.md": [
+      "8513f0a25e6cc15f35ec72d6bfa14084f96b2d9ef1881af0d52979b26669e396"
+    ],
+    "daemon-test/scripts/rll-lifecycle.mjs": [
+      "26bcc03f68b925bde33d5b44f54f627b01b7bd1809660fcb2ca507f0063f11a5"
+    ],
+    "delivery-docs/SKILL.md": [
+      "cbf292009ccdc8c81d313dec9ccdd0c6bb3dc279cf28bf763326914cb6a5f544"
+    ],
+    "desktop-test/SKILL.md": [
+      "c5c6a576952712a411f1452c16ea336b0810b4d62a78232743b56d7036d03217"
+    ],
+    "desktop-test/examples/margay-native-attachment.mjs": [
+      "ea470bb7c27f40538b9700f99d7ee5a41087fe568e1a3eb60ee7d8ad64b57d2d"
+    ],
+    "desktop-test/examples/margay-ui.md": [
+      "ed5228f0d80de7a0bc2b31572b1d5054dcfb818aa078ee22ba49469aec325158"
+    ],
+    "desktop-test/examples/margay-ui.mjs": [
+      "d7684dd413de5df8a40efa5e30df0361fb8ed35fb45dcd64bc5c306f599984e0"
+    ],
+    "desktop-test/examples/workbuddy-message.md": [
+      "fbfac33e75bebdb2bfa4d0018c978147552c831d86903924086b4ed464589c62"
+    ],
+    "desktop-test/examples/workbuddy-message.mjs": [
+      "2de409e56ba84fbbdca1627661df8a5288d7f1f349a6b369bd6717ad4fdd2476"
+    ],
+    "desktop-test/references/attachments.md": [
+      "bec0a7a1186c4c5c53c0568c3c6e5429ca14632a3c145d1af3364e9f069194e2"
+    ],
+    "desktop-test/references/electron.md": [
+      "4dcd8442906e38574c6b09f79cead6a5cd38d007d9ddf89cad0e540bc4172298"
+    ],
+    "desktop-test/references/licenses/agent-browser-LICENSE": [
+      "014bb31e83d5c2e76aea1cc6e82217346ab41362f32cb355ad0f5c10aa0aeaff"
+    ],
+    "desktop-test/references/licenses/peekaboo-LICENSE": [
+      "62316704df7426e5a79d2827ff8aca36e9abb3a73b8e68557030749ebefec667"
+    ],
+    "desktop-test/references/macos.md": [
+      "c1e8dd274dc696accfd7b68d4769dc3ec5c70d059af73208885012dc58b113f0"
+    ],
+    "desktop-test/references/message.md": [
+      "c4db0f78206815d7b7af7aa5a98247f228bb4b72f9fea503778b81a872600643"
+    ],
+    "desktop-test/references/products.md": [
+      "4e89952e16060f4b8e55b8a9709f3945674358a49f5842f331d05fc46e5cbf92"
+    ],
+    "desktop-test/references/upstream.md": [
+      "26b2f788ed79af9c022fabe64ba35834e884544c8fa84e5c61f79f42d7fd388e"
+    ],
+    "destructive-guard/SKILL.md": [
+      "46f75f173ab290903e20f94bf490b3e5070c907fe29d5f4457b931fba0ad494c"
+    ],
+    "dev-tracker/SKILL.md": [
+      "ae4a56821b1d9dd607de46b423fb5d6967b09a10fb855a502db4af68ea7e6474"
+    ],
+    "dev-tracker/scripts/README.md": [
+      "8a5fddfafa811f2c66ef718eb3066769ab4c0533927044e1df2768a0e9aa027c"
+    ],
+    "dev-tracker/scripts/app.js": [
+      "380973b2e2b7b233b6f129a83d9713767b7f4f20d50c89dfeb8ae3ee3fe8676a"
+    ],
+    "dev-tracker/scripts/fde_graph.py": [
+      "0096d6758ee9c01e3fbeefbed2860e14a2c6796d4b6db85b35406f8f309667aa"
+    ],
+    "dev-tracker/scripts/fde_navigation.py": [
+      "4d64b7694ee52fe12d38860ac3d843c23043e16cab5087226ad9420483d8c5db"
+    ],
+    "dev-tracker/scripts/fde_runtime.py": [
+      "5d6ab4d930a8a4c3b4a7c8e7bff927abc8beef06522f643cb2c35079a981b35e"
+    ],
+    "dev-tracker/scripts/graphify-code.py": [
+      "8304a316a41a4ffc444b0e04993c662ae40abf310e0c440b3120fb3c32cd487a"
+    ],
+    "dev-tracker/scripts/index.html": [
+      "05d8eee225c82955a75acab156ad3c4090b321ea715d5a43a1c1a5543533cff7"
+    ],
+    "dev-tracker/scripts/run_tests.py": [
+      "09a0fd4b22a412dd2110d2024f234d8adf5f1e1231325119fb776852666bb563"
+    ],
+    "dev-tracker/scripts/style.css": [
+      "81eee8ec270465684a472a139918c54cb84d13819bcbef3cb678a196e48c4f37"
+    ],
+    "dev-tracker/scripts/test_fde_experience.py": [
+      "f6ecf621c67b4db620305fd12a4445e532ffd94a025d212fc0862486c8cea23b"
+    ],
+    "dev-tracker/scripts/test_fde_observation.py": [
+      "3aff309ac822d7980c6b3d23aa8aa03c083ddcb60e7ce5a7e35945624e4a7ea2"
+    ],
+    "dev-tracker/scripts/test_fde_runtime.py": [
+      "4a5d8fb1bba60b20ba3be57b20fec243b9722de1ee1c59857c93454475295cc0"
+    ],
+    "dev-tracker/scripts/test_tracker.py": [
+      "abb2aa86b5781c8232823e1badda0c9fd9b14b856214dc0d9e8d534f54221be1"
+    ],
+    "dev-tracker/scripts/tracker.py": [
+      "e85a4f541b14cdb8ee79850ee08929c16d9a8d33b96505497d9119b7ca5c95b7"
+    ],
+    "diagnostic-triage/SKILL.md": [
+      "8f940b6a8f46fa2a187821f803ad2a817b073e27fa5d9fdb67f4f3448a85fdd9"
+    ],
+    "docs-publisher/SKILL.md": [
+      "27341156ebb37377da320b86e02fcda63ce295693410f32710b05ae527177947"
+    ],
+    "exec-report/SKILL.md": [
+      "d1403bafb8b91de80e947ed50a2325239c07ba4a723567da161f1d19960bd307"
+    ],
+    "fde-discovery/SKILL.md": [
+      "6f1557772964477754fb73b2dbc701e9e2c7228f218fbc285ee1cfd9ec049b5e"
+    ],
+    "fde-discovery/references/understanding.md": [
+      "80732193c75f0e93e1ec9eb84b2f752741457fc7427e940afda8615e110026b5"
+    ],
+    "fde-field-validation/SKILL.md": [
+      "3c00b106424b57031bbbf761694a04b71ee2581771018517411221aee16ab5f9"
+    ],
+    "fde-field-validation/references/observations.md": [
+      "11ea3df42809e4e83f3d408b1b4c05ecbad9885317b90eb9d706d718f9bb3ca5"
+    ],
+    "fde-project-memory/SKILL.md": [
+      "405474c6a2a31e91f4e13674680cf1d1b17b9604c60adf875c24860006b53d53"
+    ],
+    "fde-project-memory/references/materials.md": [
+      "bc6707a614b834affaea266d77ff1b84be48e275c166de32180e95f8d4b7d0ab"
+    ],
+    "fde-project-memory/references/relations.md": [
+      "a32d8a7e18d1540c1f6824af7f0abadb30cfe5f32654238938812a4b3cda67d2"
+    ],
+    "fde-runtime-improvement/SKILL.md": [
+      "16d00138af5b4949d654d64f14609310dde04f04e9b00a3c89299f08777f6354"
+    ],
+    "fde-runtime-improvement/references/consumer.md": [
+      "f5b0f4b8efa7315008ee7622ae524e48d6935430641a042e3f22eacb280b3913"
+    ],
+    "fde-runtime-improvement/references/observation.md": [
+      "cd17818781d372399b7f43fa02178149c294f18ea2efb1d266f5159f5c65f24b"
+    ],
+    "gh-issue-file/SKILL.md": [
+      "dd1c66ee2db5f210afa4648d53eafea27740f93bda32fba20aa9be8032768f41"
+    ],
+    "gh-issue-task-consumer/SKILL.md": [
+      "af3ad3867316d57d5c77eee26a338858281a21be49f9b9606da1a6bf5784f0f6"
+    ],
+    "gh-issue-triage/SKILL.md": [
+      "b20ba7cdc057f81fbae121d0167f6f3ca0d5c49f450336ccc76f29301ed41111"
+    ],
+    "guided-acceptance/SKILL.md": [
+      "1a0299a155c821aa29935cc0f41ac0f6fe80e794d349c274a9ad9765c7854a2c"
+    ],
+    "guided-acceptance/references/decisions.md": [
+      "4502ee0621d9b3d71b0d5900fffe411658e871b09d07f9f7652c159e6150207b"
+    ],
+    "guided-acceptance/references/local-interface.md": [
+      "92a6a7e16b71370f39c69414acd051504e54e535b1f372b27d786904d89cad23"
+    ],
+    "hc-test/SKILL.md": [
+      "b0dd5d283f8824fb5296d954af814d5d4071a46720fb326b43d0ba589cff23dc"
+    ],
+    "impl-coverage/SKILL.md": [
+      "893b684f03190269a62c4877719a1971f9a30547cd137639060dfc81b0b7f101"
+    ],
+    "inbound-pipeline/SKILL.md": [
+      "14a0317be117675e3a87a9c9055f5f958e1bc28e47091d2c92373f646f83fe67"
+    ],
+    "inbound-reply/SKILL.md": [
+      "1c1d325a29c0710741051834ad5c7ca45f7d0ea6e89ab0f653d8fe3107add194"
+    ],
+    "inbound-transport/SKILL.md": [
+      "6f0881b544136f8605f44f3043af5b07806f8e993cce57e62c007f2d453f1b60"
+    ],
+    "lark-inbound/SKILL.md": [
+      "67ebe8e85ac5e24b05e9363ff260f1bacba49fb027739220f15373ab3f97e748"
+    ],
+    "lisa-review/SKILL.md": [
+      "4ba658b22e3e447583643cd127a8ef8e3ee350fa01ae5af147ef00145b3f0de2"
+    ],
+    "negative-scope-recovery/SKILL.md": [
+      "c4ae57bf3bd2565d1ab353f1dcfd6f422ad1d5602d6e5e841adda0b4d07ef00c"
+    ],
+    "next-step/SKILL.md": [
+      "cf1bb34224a071c1bbfc3dc2adefc17a3ab56465ca8b033585febabdc5c95ff0"
+    ],
+    "on-track-review/SKILL.md": [
+      "8a88bac1b1121c18550dff33c0572c2646c2c088e5b2ed1e9096f74d7cdba923"
+    ],
+    "outbound-review/SKILL.md": [
+      "46060236cfed5c77e5d0b629a51ccb235e2e42f3f5e63fd58a0ac7a90f44a5b7"
+    ],
+    "outgoing-content-review/SKILL.md": [
+      "7e03a80f89c99db8a34ccd7aaea802889be05ec7f25a3013daa431c2d5c801fd"
+    ],
+    "playwright-test/SKILL.md": [
+      "d4ee7d3a1d0aa7714ec946b622e7948ece0ade0873e9a2775eaafdfe0d43cef9"
+    ],
+    "prior-conclusions/SKILL.md": [
+      "4e49920f3cdcc3ec5981bb9a9281a3cabe3183f1640fbd4f56bde1e28c307f92"
+    ],
+    "ralph-lisa-loop/SKILL.md": [
+      "53fbccb7743b08d59f8e83cd5ec4b276d213647fe18430c83142e4a23cc2227d"
+    ],
+    "read-review/SKILL.md": [
+      "8592bacd46ec0c871a804cc5ce4e17373c1a823ba67f3ab94574dfa7ff98b3fd"
+    ],
+    "release-migration/SKILL.md": [
+      "c80f438587f94fe1e7a6b8802dd1198c71098d9af3c860cccb9f20d546bf0609"
+    ],
+    "release-migration/references/release-docs.md": [
+      "352b606e0a8d3af89fd8807d979f465610a873f0173d567f985d27b3adee2d47"
+    ],
+    "remote-interaction/SKILL.md": [
+      "a3ad07bb4c0ac1dec155bc4c83f2a656f6604177978c79d38d6f661254d08ed0"
+    ],
+    "root-cause-debugging/SKILL.md": [
+      "300c76f491d50a075b39e9cd92f63398af4f37dffaeec837e66254d1fb2cc308"
+    ],
+    "security-dependency-review/SKILL.md": [
+      "9c013adb4c0b4c42ddcdf859f604c2d7fa34fb0868a2f109f20201d026a4d428"
+    ],
+    "skill-authoring/SKILL.md": [
+      "9451d10001de25f777f3c5c06d17736764af5dc1af660ad4a521a0570e3bc02d"
+    ],
+    "skill-authoring/references/data-access-and-flows.md": [
+      "bcc77f3c5f97222385bfe2967a8a81449f01dadb590e8ea6ff5d4eb10c884ac9"
+    ],
+    "skill-review/SKILL.md": [
+      "90f524784d0e88c9a14e121534b8e4da83d220ebb6ce21331b490d3a144be92b"
+    ],
+    "skill-review/references/expected-observations.json": [
+      "812e3fec19adeba6a24be5a51e99961165e603665338a309c8ab183a5a9af8cf"
+    ],
+    "skill-review/references/forward-cases.json": [
+      "954aaa75ae1c85ca599587875733f591bc6db2f2fe6ec5ece60bf05d98dfb327"
+    ],
+    "skill-review/references/forward-evaluation.md": [
+      "0fa5cdb0cbdd326f6e99cf0417fddaf43c086a498e8587b4ff27bfd8e44f8546"
+    ],
+    "solution-design/SKILL.md": [
+      "90f4ce2477eaeaa30f8cc54c6c12324800b64b5e85138659055755b2f8624956"
+    ],
+    "stack-performance/SKILL.md": [
+      "3d043ed974b1ccf550a694a8bb5dcd15c61707fa4aaa74dd8c71efb3d7e90df7"
+    ],
+    "stack-performance/examples/codex-host.mjs": [
+      "7fc69ebc57fc88610844c336ba4b28cbc3dd8055bc0649dfae61f76e0f9b265b"
+    ],
+    "stack-performance/examples/verified-file.mjs": [
+      "e8be8f0f0261d506a5f0b42e48599aa10df7f83b57a1ad894a3700ba1ffea2bc"
+    ],
+    "stack-performance/references/measurement.md": [
+      "b3d240e1dfc5ebf9734a4d24f3b38222f188c77cdd48ce9bbf4bfb424495fd53"
+    ],
+    "stack-performance/references/sources.md": [
+      "ab71d261761366209145f3c15759814fa1492ee98c9d8edf551eaa9513535e35"
+    ],
+    "stack-performance/references/task-latency.md": [
+      "def5aad3199345a6bbdd53a5dbecf1e8ce8720f7e64e7fba9c0e934ad38f496a"
+    ],
+    "stack-performance/scripts/performance.mjs": [
+      "211e7ec423905d4697caf65d5ab22b8938b60cedd3c9708537c42511ddbe0aaa"
+    ],
+    "submit-work/SKILL.md": [
+      "72d72d13ef7dd6b4dae2e74dc35e62bda456cd1a7ee68c344d1511ccdd200e98"
+    ],
+    "task-intake/SKILL.md": [
+      "b3f4d0c80a284aa38ba1dd39f9aa7676658395e17b5adb5ea2d57cbe21cdc520"
+    ],
+    "test-case-authoring/SKILL.md": [
+      "800a52c9b72f9955b7238307c1371f62d2ee4426f5f2f2f296f9860a03a1d6c4"
+    ],
+    "test-exec-evidence/SKILL.md": [
+      "b34b79458518a400360f594e36bac31edf74d491069692cec33c38d4e31069bb"
+    ],
+    "test-plan-authoring/SKILL.md": [
+      "5ba7578df05cb521e7af0a86587ccef8704fe91940cf0cd3a2c766698a52a1d0"
+    ],
+    "test-plan-authoring/acceptance-recording.md": [
+      "06851ac21756bff4a48951651718217b5901e4d4025c18e270f6e125832c0d88"
+    ],
+    "test-plan-report/SKILL.md": [
+      "163f0ef48019ad6cdac5a1b2f726431a56f8d791a8f77acf541b2bd4c307a258"
+    ],
+    "test-report-webapp/SKILL.md": [
+      "3479c79e17c16dc1d5fb05cd0348aa18d962d8c55926a1171ae8642877541baf"
+    ],
+    "test-review/SKILL.md": [
+      "dc3dd1be5fc0479e68c41d6a34432c17201301f0bfe7fedba08535669fa060a4"
+    ],
+    "test-review/example/.dual-agent/auto-tdd-plan-test-review-demo.json": [
+      "73a2ce4b63c8e76c025958d2e72d7de5906470722bc57298ca266d3146988901"
+    ],
+    "test-review/example/.dual-agent/test-execution-log.jsonl": [
+      "81703e3a79f2e3408930a73640338b04c6a98168267ba8892ced8d52f98528a6"
+    ],
+    "test-review/example/.dual-agent/test-reports/test-review-demo/run-1.json": [
+      "634dcee9793b07a39f33a676e8c326ba3bba99f13176857eb8ba607ad3bb4312"
+    ],
+    "test-review/example/README.md": [
+      "ed386703afa7a3198590fc5bf0628ed0ce5c43d7fc947b076cf8e7f36cc8dae1"
+    ],
+    "testharness-reliability/SKILL.md": [
+      "5615239280f7a94891bc9fd7fe49c7d47114cca2041c20dfc83675b32f0df6f1"
+    ],
+    "view-status/SKILL.md": [
+      "5de312e2957960fc0c4f1519011ffb6e7ced7a4c7e2654e4a58133f5abdebab8"
+    ],
+    "waste-review/SKILL.md": [
+      "b48c6d3ee524d65512eee5dd5da2762ebe0562c72dea71de22279afad0e314ba"
+    ],
+    "wezterm-test/SKILL.md": [
+      "0e4ec086f4734be10129926ad40a92ec67376bad716886efa4f839f09fdf6621"
+    ],
+    "wezterm-test/references/observations.md": [
+      "ad9bde3a9c94e46dd13d49715eec011182f5316e8935af9eabf9633cc07d457c"
+    ],
+    "workspace-isolation/SKILL.md": [
+      "835f6a7f4cf04a270bae290ef035bfa53745a909d0ae47ff138621acac79a215"
+    ],
+    "xplatform-smoke/SKILL.md": [
+      "a2e7ba1c1382ab630f045f9d9e5b231d04b0ea259b65d7c96cd3b7925f06bc91"
+    ]
+  }
+}

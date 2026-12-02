@@ -1,0 +1,35 @@
+{
+  "name": "nda-review",
+  "version": "v1",
+  "matterType": "合同审查",
+  "checkItems": [
+    {
+      "id": "confidential-scope",
+      "clauseKeywords": ["保密信息", "保密范围", "定义"],
+      "requirement": "保密信息范围应明确界定，避免过宽或过窄",
+      "riskIfMissing": "high",
+      "requiredCitations": ["minfadian-509"]
+    },
+    {
+      "id": "confidential-term",
+      "clauseKeywords": ["保密期限", "期限", "有效期"],
+      "requirement": "保密期限应明确且合理（通常 3-5 年）",
+      "riskIfMissing": "high",
+      "requiredCitations": ["minfadian-509"]
+    },
+    {
+      "id": "breach-liability",
+      "clauseKeywords": ["违约责任", "违约金", "赔偿"],
+      "requirement": "违约责任条款应约定违约金或损失赔偿计算方法",
+      "riskIfMissing": "high",
+      "requiredCitations": ["minfadian-577", "minfadian-585"]
+    },
+    {
+      "id": "dispute-resolution",
+      "clauseKeywords": ["争议解决", "仲裁", "管辖"],
+      "requirement": "应约定明确的争议解决方式",
+      "riskIfMissing": "medium",
+      "requiredCitations": ["minfadian-509"]
+    }
+  ]
+}

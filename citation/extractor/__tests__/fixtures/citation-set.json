@@ -1,0 +1,473 @@
+{
+  "positive": [
+    {
+      "text": "依据《中华人民共和国民法典》第五百七十七条，应承担违约责任。",
+      "expect": [
+        {
+          "kind": "statute",
+          "lawName": "中华人民共和国民法典",
+          "slug": "minfadian-577",
+          "num": "577"
+        }
+      ]
+    },
+    {
+      "text": "《民法典》第577条规定了违约责任。",
+      "expect": [
+        {
+          "kind": "statute",
+          "lawName": "民法典",
+          "slug": "minfadian-577",
+          "num": "577"
+        }
+      ]
+    },
+    {
+      "text": "根据《民法典》第一百四十三条之规定。",
+      "expect": [
+        {
+          "kind": "statute",
+          "lawName": "民法典",
+          "slug": "minfadian-143",
+          "num": "143"
+        }
+      ]
+    },
+    {
+      "text": "《公司法》第十六条第一款对担保决议有明确要求。",
+      "expect": [
+        {
+          "kind": "statute",
+          "lawName": "公司法",
+          "slug": "gongsifa-16",
+          "num": "16",
+          "kuan": 1
+        }
+      ]
+    },
+    {
+      "text": "《民法典》第四百九十七条第一款第二项属于格式条款无效情形。",
+      "expect": [
+        {
+          "kind": "statute",
+          "lawName": "民法典",
+          "slug": "minfadian-497",
+          "num": "497",
+          "kuan": 1,
+          "xiang": 2
+        }
+      ]
+    },
+    {
+      "text": "《中华人民共和国合同法》第一百零七条（已废止）曾规定违约责任。",
+      "expect": [
+        {
+          "kind": "statute",
+          "lawName": "中华人民共和国合同法",
+          "slug": "hetongfa-107",
+          "num": "107"
+        }
+      ]
+    },
+    {
+      "text": "《最高人民法院关于适用〈民法典〉合同编通则若干问题的解释》第六十五条支持该请求。",
+      "expect": [
+        {
+          "kind": "judicial-interpretation",
+          "lawName": "最高人民法院关于适用〈民法典〉合同编通则若干问题的解释",
+          "slug": "sifajieshi-hetong-65",
+          "num": "65"
+        }
+      ]
+    },
+    {
+      "text": "参照《最高人民法院关于审理买卖合同纠纷案件适用法律问题的解释》第二条处理预约合同。",
+      "expect": [
+        {
+          "kind": "judicial-interpretation",
+          "lawName": "最高人民法院关于审理买卖合同纠纷案件适用法律问题的解释",
+          "slug": "sifajieshi-maimai-2",
+          "num": "2"
+        }
+      ]
+    },
+    {
+      "text": "（2023）最高法民终123号判决对此有明确认定。",
+      "expect": [
+        {
+          "kind": "case",
+          "caseNumber": "（2023）最高法民终123号"
+        }
+      ]
+    },
+    {
+      "text": "(2024)京04民初1001号民事判决书认为格式条款未尽提示义务。",
+      "expect": [
+        {
+          "kind": "case",
+          "caseNumber": "(2024)京04民初1001号"
+        }
+      ]
+    },
+    {
+      "text": "（2019）最高法民再45号再审改判。",
+      "expect": [
+        {
+          "kind": "case",
+          "caseNumber": "（2019）最高法民再45号"
+        }
+      ]
+    },
+    {
+      "text": "指导案例15号确立了人格混同的裁判规则。",
+      "expect": [
+        {
+          "kind": "guiding-case",
+          "no": 15,
+          "slug": "zhidao-anli-15"
+        }
+      ]
+    },
+    {
+      "text": "参见指导性案例第167号。",
+      "expect": [
+        {
+          "kind": "guiding-case",
+          "no": 167,
+          "slug": "zhidao-anli-167"
+        }
+      ]
+    },
+    {
+      "text": "《民法典》第五百八十五条与第五百八十四条应结合适用。",
+      "expect": [
+        {
+          "kind": "statute",
+          "lawName": "民法典",
+          "slug": "minfadian-585",
+          "num": "585"
+        },
+        {
+          "kind": "statute",
+          "lawName": "民法典",
+          "slug": "minfadian-584",
+          "num": "584"
+        }
+      ]
+    },
+    {
+      "text": "依《民法典》第533条主张情势变更。",
+      "expect": [
+        {
+          "kind": "statute",
+          "lawName": "民法典",
+          "slug": "minfadian-533",
+          "num": "533"
+        }
+      ]
+    },
+    {
+      "text": "《中华人民共和国公司法》第15条允许公司对外投资。",
+      "expect": [
+        {
+          "kind": "statute",
+          "lawName": "中华人民共和国公司法",
+          "slug": "gongsifa-15",
+          "num": "15"
+        }
+      ]
+    },
+    {
+      "text": "《数据安全法》第二十一条建立分类分级制度。",
+      "expect": [
+        {
+          "kind": "statute",
+          "lawName": "数据安全法",
+          "slug": null,
+          "num": "21"
+        }
+      ]
+    },
+    {
+      "text": "《网络数据安全管理条例》第二十七条要求建立管理制度。",
+      "expect": [
+        {
+          "kind": "statute",
+          "lawName": "网络数据安全管理条例",
+          "slug": null,
+          "num": "27"
+        }
+      ]
+    },
+    {
+      "text": "《民法典》第一千二百六十条规定施行日期。",
+      "expect": [
+        {
+          "kind": "statute",
+          "lawName": "民法典",
+          "slug": "minfadian-1260",
+          "num": "1260"
+        }
+      ]
+    },
+    {
+      "text": "《刑法》第二百六十六条之一另有规定。",
+      "expect": [
+        {
+          "kind": "statute",
+          "lawName": "刑法",
+          "slug": null,
+          "num": "266之1"
+        }
+      ]
+    },
+    {
+      "text": "本案争议应适用《民法典》第五百六十三条第一款。",
+      "expect": [
+        {
+          "kind": "statute",
+          "lawName": "民法典",
+          "slug": "minfadian-563",
+          "num": "563",
+          "kuan": 1
+        }
+      ]
+    },
+    {
+      "text": "如《民法典》第496条、第497条及（2024）京04民初1001号判决所示，格式条款须尽提示义务。",
+      "expect": [
+        {
+          "kind": "statute",
+          "lawName": "民法典",
+          "slug": "minfadian-496",
+          "num": "496"
+        },
+        {
+          "kind": "statute",
+          "lawName": "民法典",
+          "slug": "minfadian-497",
+          "num": "497"
+        },
+        {
+          "kind": "case",
+          "caseNumber": "（2024）京04民初1001号"
+        }
+      ]
+    },
+    {
+      "text": "《劳动合同法实施条例》第六条另行细化。",
+      "expect": [
+        {
+          "kind": "statute",
+          "lawName": "劳动合同法实施条例",
+          "slug": null,
+          "num": "6"
+        }
+      ]
+    },
+    {
+      "text": "《最高人民法院关于适用〈中华人民共和国民法典〉合同编通则若干问题的解释》第九条要求依职权审查。",
+      "expect": [
+        {
+          "kind": "judicial-interpretation",
+          "lawName": "最高人民法院关于适用〈中华人民共和国民法典〉合同编通则若干问题的解释",
+          "slug": "sifajieshi-hetong-9",
+          "num": "9"
+        }
+      ]
+    },
+    {
+      "text": "（2021）沪74民初88号一审判决支持原告。",
+      "expect": [
+        {
+          "kind": "case",
+          "caseNumber": "（2021）沪74民初88号"
+        }
+      ]
+    },
+    {
+      "text": "依照《宪法》第三十三条公民在法律面前一律平等。",
+      "expect": [
+        {
+          "kind": "statute",
+          "lawName": "宪法",
+          "slug": null,
+          "num": "33"
+        }
+      ]
+    },
+    {
+      "text": "《企业登记管理条例》第十二条要求三十日内变更登记。",
+      "expect": [
+        {
+          "kind": "statute",
+          "lawName": "企业登记管理条例",
+          "slug": null,
+          "num": "12"
+        }
+      ]
+    },
+    {
+      "text": "《个人信息保护法》第十三条第一款第一项以同意为处理前提。",
+      "expect": [
+        {
+          "kind": "statute",
+          "lawName": "个人信息保护法",
+          "slug": "gerenxinxi-baohufa-13",
+          "num": "13",
+          "kuan": 1,
+          "xiang": 1
+        }
+      ]
+    },
+    {
+      "text": "（2022）粤03执456号执行裁定已作出。",
+      "expect": [
+        {
+          "kind": "case",
+          "caseNumber": "（2022）粤03执456号"
+        }
+      ]
+    },
+    {
+      "text": "指导案例第96号与本案案情类似。",
+      "expect": [
+        {
+          "kind": "guiding-case",
+          "no": 96,
+          "slug": "zhidao-anli-96"
+        }
+      ]
+    },
+    {
+      "text": "《民法典》第五百零九条要求全面履行与诚信履行。",
+      "expect": [
+        {
+          "kind": "statute",
+          "lawName": "民法典",
+          "slug": "minfadian-509",
+          "num": "509"
+        }
+      ]
+    },
+    {
+      "text": "《民法典》第153条第二款涉及公序良俗。",
+      "expect": [
+        {
+          "kind": "statute",
+          "lawName": "民法典",
+          "slug": "minfadian-153",
+          "num": "153",
+          "kuan": 2
+        }
+      ]
+    },
+    {
+      "text": "（2020）浙01民终2345号二审维持原判。",
+      "expect": [
+        {
+          "kind": "case",
+          "caseNumber": "（2020）浙01民终2345号"
+        }
+      ]
+    },
+    {
+      "text": "《证券法》第八十五条规定虚假陈述赔偿责任。",
+      "expect": [
+        {
+          "kind": "statute",
+          "lawName": "证券法",
+          "slug": null,
+          "num": "85"
+        }
+      ]
+    },
+    {
+      "text": "《行政处罚法》第三十三条第一款确立首违不罚。",
+      "expect": [
+        {
+          "kind": "statute",
+          "lawName": "行政处罚法",
+          "slug": null,
+          "num": "33",
+          "kuan": 1
+        }
+      ]
+    },
+    {
+      "text": "《民法典》第四百六十五条保护依法成立的合同。",
+      "expect": [
+        {
+          "kind": "statute",
+          "lawName": "民法典",
+          "slug": "minfadian-465",
+          "num": "465"
+        }
+      ]
+    },
+    {
+      "text": "依据《反不正当竞争法》第九条保护商业秘密。",
+      "expect": [
+        {
+          "kind": "statute",
+          "lawName": "反不正当竞争法",
+          "slug": null,
+          "num": "9"
+        }
+      ]
+    },
+    {
+      "text": "（2018）京民申789号裁定驳回再审申请。",
+      "expect": [
+        {
+          "kind": "case",
+          "caseNumber": "（2018）京民申789号"
+        }
+      ]
+    }
+  ],
+  "negative": [
+    {
+      "text": "根据《服务合同》第3条，乙方应按期交付。"
+    },
+    {
+      "text": "《合作协议》第五条约定了保密义务。"
+    },
+    {
+      "text": "详见《项目需求说明书》第2条。"
+    },
+    {
+      "text": "《人民日报》2023年报道了该案件。"
+    },
+    {
+      "text": "会议纪要第3条记录了讨论结果。"
+    },
+    {
+      "text": "第577条本身没有书名号不构成规范引证。"
+    },
+    {
+      "text": "订单编号（2023）A-123号已发货。"
+    },
+    {
+      "text": "《三体》第10章描写了红岸基地。"
+    },
+    {
+      "text": "产品《用户手册》第4条说明了保修范围。"
+    },
+    {
+      "text": "2023年第5号台风登陆。"
+    },
+    {
+      "text": "《采购合同》第十六条第一款约定验收标准。"
+    },
+    {
+      "text": "内部规章《员工手册》第8条与法律无关。"
+    },
+    {
+      "text": "《千与千寻》第20分钟出现了汤屋。"
+    },
+    {
+      "text": "标书《技术方案》第七条描述实施路径。"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "files": {
+    "check-turn.md": "182258741cce206994f14199ba8d7070d66a74acf53e3c57c5a64b98476d620d",
+    "next-step.md": "29f743554b8c8e5c907d87a6144f8ec902a4bfd8cab6f04f2891708d528a3081",
+    "read-review.md": "669dcc24150be41f068dd5c8daada8edfa65aa478661fbcb43acf7ae34da5c6e",
+    "submit-work.md": "936baea1cb8dce4bd1f70e1a5746781bb57e36a8b856b58ecee65c5b34f5cf07",
+    "view-status.md": "3b65e0c0eea2e542e8c778e5f4237a4ad3deda334732a040d4c589d5546c0127"
+  },
+  "history": {
+    "check-turn.md": [
+      "182258741cce206994f14199ba8d7070d66a74acf53e3c57c5a64b98476d620d"
+    ],
+    "next-step.md": [
+      "29f743554b8c8e5c907d87a6144f8ec902a4bfd8cab6f04f2891708d528a3081"
+    ],
+    "read-review.md": [
+      "669dcc24150be41f068dd5c8daada8edfa65aa478661fbcb43acf7ae34da5c6e"
+    ],
+    "submit-work.md": [
+      "936baea1cb8dce4bd1f70e1a5746781bb57e36a8b856b58ecee65c5b34f5cf07"
+    ],
+    "view-status.md": [
+      "3b65e0c0eea2e542e8c778e5f4237a4ad3deda334732a040d4c589d5546c0127"
+    ]
+  }
+}

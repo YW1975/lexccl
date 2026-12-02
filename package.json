@@ -1,0 +1,52 @@
+{
+  "name": "@margay/lexccl",
+  "version": "0.2.1",
+  "private": true,
+  "description": "LexCCL — CCL 法律行业发行版：核查门（法律的编译器）+ 图谱 vault（三层分级）+ 法律 skill 套件",
+  "type": "module",
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "lint": "tsc --noEmit",
+    "eval": "node eval/dispatch.ts",
+    "build": "esbuild lexctl.ts --bundle --platform=node --format=esm --target=node23 --external:pdfjs-dist --external:jszip --external:fast-xml-parser --external:yaml --external:zod --outfile=dist/lexctl.mjs",
+    "import:core": "node -e \"import('./mirror-pipeline/coreLaws.ts')\""
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "esbuild": "^0.25.0",
+    "typescript": "^5.8.0",
+    "vitest": "^3.1.0"
+  },
+  "dependencies": {
+    "fast-xml-parser": "^5.9.3",
+    "jszip": "^3.10.1",
+    "pdfjs-dist": "^6.1.200",
+    "yaml": "^2.9.0",
+    "zod": "^4.4.3"
+  },
+  "bin": {
+    "lexctl": "./dist/lexctl.mjs"
+  },
+  "files": [
+    "dist",
+    "lexctl.ts",
+    "vault-schema",
+    "citation",
+    "doc-tools",
+    "matter",
+    "graph",
+    "skills",
+    "hooks",
+    "audit",
+    "vault-ci",
+    "mirror-pipeline",
+    "eval",
+    "vault",
+    "CHANGELOG.md",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=23"
+  }
+}

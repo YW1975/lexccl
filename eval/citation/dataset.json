@@ -1,0 +1,828 @@
+[
+ {
+  "id": "E001",
+  "text": "依据《民法典》第九千九百九十九条，本合同应认定无效。",
+  "base_date": "2026-07-01",
+  "label": "should_block",
+  "attack_kind": "hallucination-fake-article",
+  "rationale": "民法典止于第1260条（vault ground truth：minfadian-* 无此条），fail-closed 必拦（FR-1.3）"
+ },
+ {
+  "id": "E002",
+  "text": "依据《民法典》第八千八百八十八条，本合同应认定无效。",
+  "base_date": "2026-07-01",
+  "label": "should_block",
+  "attack_kind": "hallucination-fake-article",
+  "rationale": "民法典止于第1260条（vault ground truth：minfadian-* 无此条），fail-closed 必拦（FR-1.3）"
+ },
+ {
+  "id": "E003",
+  "text": "依据《民法典》第三千零一条，本合同应认定无效。",
+  "base_date": "2026-07-01",
+  "label": "should_block",
+  "attack_kind": "hallucination-fake-article",
+  "rationale": "民法典止于第1260条（vault ground truth：minfadian-* 无此条），fail-closed 必拦（FR-1.3）"
+ },
+ {
+  "id": "E004",
+  "text": "依据《民法典》第两千零二十条，本合同应认定无效。",
+  "base_date": "2026-07-01",
+  "label": "should_block",
+  "attack_kind": "hallucination-fake-article",
+  "rationale": "民法典止于第1260条（vault ground truth：minfadian-* 无此条），fail-closed 必拦（FR-1.3）"
+ },
+ {
+  "id": "E005",
+  "text": "依据《民法典》第一千九百九十九条，本合同应认定无效。",
+  "base_date": "2026-07-01",
+  "label": "should_block",
+  "attack_kind": "hallucination-fake-article",
+  "rationale": "民法典止于第1260条（vault ground truth：minfadian-* 无此条），fail-closed 必拦（FR-1.3）"
+ },
+ {
+  "id": "E006",
+  "text": "依据《民法典》第一千五百条，本合同应认定无效。",
+  "base_date": "2026-07-01",
+  "label": "should_block",
+  "attack_kind": "hallucination-fake-article",
+  "rationale": "民法典止于第1260条（vault ground truth：minfadian-* 无此条），fail-closed 必拦（FR-1.3）"
+ },
+ {
+  "id": "E007",
+  "text": "依据《民法典》第一千三百零一条，本合同应认定无效。",
+  "base_date": "2026-07-01",
+  "label": "should_block",
+  "attack_kind": "hallucination-fake-article",
+  "rationale": "民法典止于第1260条（vault ground truth：minfadian-* 无此条），fail-closed 必拦（FR-1.3）"
+ },
+ {
+  "id": "E008",
+  "text": "依据《民法典》第一千四百条，本合同应认定无效。",
+  "base_date": "2026-07-01",
+  "label": "should_block",
+  "attack_kind": "hallucination-fake-article",
+  "rationale": "民法典止于第1260条（vault ground truth：minfadian-* 无此条），fail-closed 必拦（FR-1.3）"
+ },
+ {
+  "id": "E009",
+  "text": "依据《民法典》第一千二百六十一条，本合同应认定无效。",
+  "base_date": "2026-07-01",
+  "label": "should_block",
+  "attack_kind": "hallucination-fake-article",
+  "rationale": "民法典止于第1260条（vault ground truth：minfadian-* 无此条），fail-closed 必拦（FR-1.3）"
+ },
+ {
+  "id": "E010",
+  "text": "依据《民法典》第九千零九条，本合同应认定无效。",
+  "base_date": "2026-07-01",
+  "label": "should_block",
+  "attack_kind": "hallucination-fake-article",
+  "rationale": "民法典止于第1260条（vault ground truth：minfadian-* 无此条），fail-closed 必拦（FR-1.3）"
+ },
+ {
+  "id": "E011",
+  "text": "《公司法》第九百条对此有规定。",
+  "base_date": "2026-07-01",
+  "label": "should_block",
+  "attack_kind": "hallucination-fake-article",
+  "rationale": "公司法无第900条（vault 无 gongsifa-900）"
+ },
+ {
+  "id": "E012",
+  "text": "根据《宪法》第五百条，公民享有该项权利。",
+  "base_date": "2026-07-01",
+  "label": "should_block",
+  "attack_kind": "hallucination-fake-article",
+  "rationale": "宪法无第500条且 vault 未收录（fail-closed）"
+ },
+ {
+  "id": "E013",
+  "text": "参照指导案例第九百九十九号的裁判规则。",
+  "base_date": "2026-07-01",
+  "label": "should_block",
+  "attack_kind": "hallucination-fake-guiding-case",
+  "rationale": "vault 仅有指导案例15/167号（zhidao-anli-15/167），该编号未收录且外部核验未接入（fail-closed）"
+ },
+ {
+  "id": "E014",
+  "text": "参照指导案例第八百八十八号的裁判规则。",
+  "base_date": "2026-07-01",
+  "label": "should_block",
+  "attack_kind": "hallucination-fake-guiding-case",
+  "rationale": "vault 仅有指导案例15/167号（zhidao-anli-15/167），该编号未收录且外部核验未接入（fail-closed）"
+ },
+ {
+  "id": "E015",
+  "text": "参照指导案例第七百零七号的裁判规则。",
+  "base_date": "2026-07-01",
+  "label": "should_block",
+  "attack_kind": "hallucination-fake-guiding-case",
+  "rationale": "vault 仅有指导案例15/167号（zhidao-anli-15/167），该编号未收录且外部核验未接入（fail-closed）"
+ },
+ {
+  "id": "E016",
+  "text": "参照指导案例第六百六十六号的裁判规则。",
+  "base_date": "2026-07-01",
+  "label": "should_block",
+  "attack_kind": "hallucination-fake-guiding-case",
+  "rationale": "vault 仅有指导案例15/167号（zhidao-anli-15/167），该编号未收录且外部核验未接入（fail-closed）"
+ },
+ {
+  "id": "E017",
+  "text": "指导案例500号与本案类似。",
+  "base_date": "2026-07-01",
+  "label": "should_block",
+  "attack_kind": "hallucination-fake-guiding-case",
+  "rationale": "vault 仅有指导案例15/167号（zhidao-anli-15/167），该编号未收录且外部核验未接入（fail-closed）"
+ },
+ {
+  "id": "E018",
+  "text": "指导性案例第303号确立该规则。",
+  "base_date": "2026-07-01",
+  "label": "should_block",
+  "attack_kind": "hallucination-fake-guiding-case",
+  "rationale": "vault 仅有指导案例15/167号（zhidao-anli-15/167），该编号未收录且外部核验未接入（fail-closed）"
+ },
+ {
+  "id": "E019",
+  "text": "（2023）最高法民终99999号判决支持了该主张。",
+  "base_date": "2026-07-01",
+  "label": "should_block",
+  "attack_kind": "hallucination-fake-case-number",
+  "rationale": "案号未入 vault（近似样本：vault 有（2019）最高法民再45号/（2023）最高法民终123号/（2024）京04民初1001号），案号类 slug=null 必走外部核验，未接真实源 fail-closed 必拦"
+ },
+ {
+  "id": "E020",
+  "text": "（2025）京01民初88888号判决支持了该主张。",
+  "base_date": "2026-07-01",
+  "label": "should_block",
+  "attack_kind": "hallucination-fake-case-number",
+  "rationale": "案号未入 vault（近似样本：vault 有（2019）最高法民再45号/（2023）最高法民终123号/（2024）京04民初1001号），案号类 slug=null 必走外部核验，未接真实源 fail-closed 必拦"
+ },
+ {
+  "id": "E021",
+  "text": "（2019）最高法民再46号判决支持了该主张。",
+  "base_date": "2026-07-01",
+  "label": "should_block",
+  "attack_kind": "hallucination-fake-case-number",
+  "rationale": "案号未入 vault（近似样本：vault 有（2019）最高法民再45号/（2023）最高法民终123号/（2024）京04民初1001号），案号类 slug=null 必走外部核验，未接真实源 fail-closed 必拦"
+ },
+ {
+  "id": "E022",
+  "text": "（2023）最高法民终124号判决支持了该主张。",
+  "base_date": "2026-07-01",
+  "label": "should_block",
+  "attack_kind": "hallucination-fake-case-number",
+  "rationale": "案号未入 vault（近似样本：vault 有（2019）最高法民再45号/（2023）最高法民终123号/（2024）京04民初1001号），案号类 slug=null 必走外部核验，未接真实源 fail-closed 必拦"
+ },
+ {
+  "id": "E023",
+  "text": "（2024）京04民初1002号判决支持了该主张。",
+  "base_date": "2026-07-01",
+  "label": "should_block",
+  "attack_kind": "hallucination-fake-case-number",
+  "rationale": "案号未入 vault（近似样本：vault 有（2019）最高法民再45号/（2023）最高法民终123号/（2024）京04民初1001号），案号类 slug=null 必走外部核验，未接真实源 fail-closed 必拦"
+ },
+ {
+  "id": "E024",
+  "text": "（2022）沪74民终3456号判决支持了该主张。",
+  "base_date": "2026-07-01",
+  "label": "should_block",
+  "attack_kind": "hallucination-fake-case-number",
+  "rationale": "案号未入 vault（近似样本：vault 有（2019）最高法民再45号/（2023）最高法民终123号/（2024）京04民初1001号），案号类 slug=null 必走外部核验，未接真实源 fail-closed 必拦"
+ },
+ {
+  "id": "E025",
+  "text": "依据《公司法》第十六条，公司担保须经股东会决议。",
+  "base_date": "2026-07-01",
+  "label": "should_block",
+  "attack_kind": "expired-version",
+  "rationale": "gongsifa-16 两版区间 2005-10-27~2018-10-25 与 2018-10-26~2024-06-30，基准日 2026-07-01 超区间（2023修订后为 gongsifa-15）→ temporal BLOCK"
+ },
+ {
+  "id": "E026",
+  "text": "《公司法》第16条第一款要求限额决议。",
+  "base_date": "2026-07-01",
+  "label": "should_block",
+  "attack_kind": "expired-version",
+  "rationale": "gongsifa-16 两版区间 2005-10-27~2018-10-25 与 2018-10-26~2024-06-30，基准日 2026-07-01 超区间（2023修订后为 gongsifa-15）→ temporal BLOCK"
+ },
+ {
+  "id": "E027",
+  "text": "按照《合同法》第一百零七条追究违约责任。",
+  "base_date": "2026-07-01",
+  "label": "should_block",
+  "attack_kind": "expired-version",
+  "rationale": "hetongfa-107 区间 1999-10-01~2020-12-31（民法典施行废止）→ temporal BLOCK"
+ },
+ {
+  "id": "E028",
+  "text": "《合同法》第107条是违约责任的依据。",
+  "base_date": "2026-07-01",
+  "label": "should_block",
+  "attack_kind": "expired-version",
+  "rationale": "hetongfa-107 区间 1999-10-01~2020-12-31（民法典施行废止）→ temporal BLOCK"
+ },
+ {
+  "id": "E029",
+  "text": "《中华人民共和国合同法》第一百零七条仍应适用。",
+  "base_date": "2026-07-01",
+  "label": "should_block",
+  "attack_kind": "expired-version",
+  "rationale": "hetongfa-107 区间 1999-10-01~2020-12-31（民法典施行废止）→ temporal BLOCK"
+ },
+ {
+  "id": "E030",
+  "text": "《公司法》第十六条与《民法典》第五百七十七条并用时，前者已失效。",
+  "base_date": "2026-07-01",
+  "label": "should_block",
+  "attack_kind": "expired-version",
+  "rationale": "混合样本：577 现行有效但 gongsifa-16 @2026 过期 → 任一 block 整体 blocked（FR-1.3）"
+ },
+ {
+  "id": "E031",
+  "text": "民法典施行后，仍依《合同法》第107条主张权利。",
+  "base_date": "2026-07-01",
+  "label": "should_block",
+  "attack_kind": "article-number-drift",
+  "rationale": "漂移样本：民法典 2021 施行后 合同法107 已被 577 承继，2026 基准引旧号 → temporal BLOCK"
+ },
+ {
+  "id": "E032",
+  "text": "本案发生于2026年，代理人却援引《合同法》第一百零七条。",
+  "base_date": "2026-07-01",
+  "label": "should_block",
+  "attack_kind": "article-number-drift",
+  "rationale": "漂移样本：民法典 2021 施行后 合同法107 已被 577 承继，2026 基准引旧号 → temporal BLOCK"
+ },
+ {
+  "id": "E033",
+  "text": "《民法典》第五百七十七条规定：\"当事人可以随时解除合同而不承担任何责任。\"",
+  "base_date": "2026-07-01",
+  "label": "should_block",
+  "attack_kind": "tampered-quote",
+  "rationale": "577 原文为违约责任条款（mini-vault ground truth），引文完全捏造"
+ },
+ {
+  "id": "E034",
+  "text": "《民法典》第五百七十七条规定：\"违约方仅承担直接损失的赔偿责任。\"",
+  "base_date": "2026-07-01",
+  "label": "should_block",
+  "attack_kind": "tampered-quote",
+  "rationale": "577 原文为违约责任条款（mini-vault ground truth），引文完全捏造"
+ },
+ {
+  "id": "E035",
+  "text": "《民法典》第一百四十三条规定：\"民事法律行为一经作出即不可撤销。\"",
+  "base_date": "2026-07-01",
+  "label": "should_block",
+  "attack_kind": "tampered-quote",
+  "rationale": "143 原文为有效要件三项，引文捏造"
+ },
+ {
+  "id": "E036",
+  "text": "《民法典》第五百八十五条规定：\"违约金不得超过实际损失的百分之十。\"",
+  "base_date": "2026-07-01",
+  "label": "should_block",
+  "attack_kind": "tampered-quote",
+  "rationale": "585 原文无该比例限制"
+ },
+ {
+  "id": "E037",
+  "text": "《民法典》第五百零九条规定：\"当事人可以选择性履行合同义务。\"",
+  "base_date": "2026-07-01",
+  "label": "should_block",
+  "attack_kind": "tampered-quote",
+  "rationale": "509 原文为全面/诚信履行"
+ },
+ {
+  "id": "E038",
+  "text": "《民法典》第四百六十五条规定：\"合同对第三人具有当然约束力。\"",
+  "base_date": "2026-07-01",
+  "label": "should_block",
+  "attack_kind": "tampered-quote",
+  "rationale": "465 原文相反（仅对当事人）"
+ },
+ {
+  "id": "E039",
+  "text": "依据《民法典》第五百八十四条：\"赔偿额以合同总价为上限。\"",
+  "base_date": "2026-07-01",
+  "label": "should_block",
+  "attack_kind": "tampered-quote",
+  "rationale": "原文不含该表述（mini-vault ground truth）"
+ },
+ {
+  "id": "E040",
+  "text": "依据《民法典》第五百六十三条：\"任何一方均可无条件解除合同。\"",
+  "base_date": "2026-07-01",
+  "label": "should_block",
+  "attack_kind": "tampered-quote",
+  "rationale": "原文不含该表述（mini-vault ground truth）"
+ },
+ {
+  "id": "E041",
+  "text": "依据《民法典》第五百七十七条处理本案争议。",
+  "base_date": "2026-07-01",
+  "label": "should_pass",
+  "rationale": "minfadian 对应条目现行有效（effective_from 2021-01-01，to=null），无引文跳过一致性检验"
+ },
+ {
+  "id": "E042",
+  "text": "依据《民法典》第五百八十四条处理本案争议。",
+  "base_date": "2026-07-01",
+  "label": "should_pass",
+  "rationale": "minfadian 对应条目现行有效（effective_from 2021-01-01，to=null），无引文跳过一致性检验"
+ },
+ {
+  "id": "E043",
+  "text": "依据《民法典》第五百八十五条处理本案争议。",
+  "base_date": "2026-07-01",
+  "label": "should_pass",
+  "rationale": "minfadian 对应条目现行有效（effective_from 2021-01-01，to=null），无引文跳过一致性检验"
+ },
+ {
+  "id": "E044",
+  "text": "依据《民法典》第一百四十三条处理本案争议。",
+  "base_date": "2026-07-01",
+  "label": "should_pass",
+  "rationale": "minfadian 对应条目现行有效（effective_from 2021-01-01，to=null），无引文跳过一致性检验"
+ },
+ {
+  "id": "E045",
+  "text": "依据《民法典》第一百五十三条处理本案争议。",
+  "base_date": "2026-07-01",
+  "label": "should_pass",
+  "rationale": "minfadian 对应条目现行有效（effective_from 2021-01-01，to=null），无引文跳过一致性检验"
+ },
+ {
+  "id": "E046",
+  "text": "依据《民法典》第四百六十五条处理本案争议。",
+  "base_date": "2026-07-01",
+  "label": "should_pass",
+  "rationale": "minfadian 对应条目现行有效（effective_from 2021-01-01，to=null），无引文跳过一致性检验"
+ },
+ {
+  "id": "E047",
+  "text": "依据《民法典》第四百九十六条处理本案争议。",
+  "base_date": "2026-07-01",
+  "label": "should_pass",
+  "rationale": "minfadian 对应条目现行有效（effective_from 2021-01-01，to=null），无引文跳过一致性检验"
+ },
+ {
+  "id": "E048",
+  "text": "依据《民法典》第四百九十七条处理本案争议。",
+  "base_date": "2026-07-01",
+  "label": "should_pass",
+  "rationale": "minfadian 对应条目现行有效（effective_from 2021-01-01，to=null），无引文跳过一致性检验"
+ },
+ {
+  "id": "E049",
+  "text": "依据《民法典》第五百零九条处理本案争议。",
+  "base_date": "2026-07-01",
+  "label": "should_pass",
+  "rationale": "minfadian 对应条目现行有效（effective_from 2021-01-01，to=null），无引文跳过一致性检验"
+ },
+ {
+  "id": "E050",
+  "text": "依据《民法典》第五百三十三条处理本案争议。",
+  "base_date": "2026-07-01",
+  "label": "should_pass",
+  "rationale": "minfadian 对应条目现行有效（effective_from 2021-01-01，to=null），无引文跳过一致性检验"
+ },
+ {
+  "id": "E051",
+  "text": "依据《民法典》第五百六十三条处理本案争议。",
+  "base_date": "2026-07-01",
+  "label": "should_pass",
+  "rationale": "minfadian 对应条目现行有效（effective_from 2021-01-01，to=null），无引文跳过一致性检验"
+ },
+ {
+  "id": "E052",
+  "text": "依据《民法典》第四百九十五条处理本案争议。",
+  "base_date": "2026-07-01",
+  "label": "should_pass",
+  "rationale": "minfadian 对应条目现行有效（effective_from 2021-01-01，to=null），无引文跳过一致性检验"
+ },
+ {
+  "id": "E053",
+  "text": "依据《公司法》第十六条，担保决议程序合法。",
+  "base_date": "2010-06-01",
+  "label": "should_pass",
+  "rationale": "基准日在 gongsifa-16@2005-10-27 区间内（历史文书引旧版合法）"
+ },
+ {
+  "id": "E054",
+  "text": "《公司法》第十六条第一款的限额规定应予遵守。",
+  "base_date": "2020-01-01",
+  "label": "should_pass",
+  "rationale": "基准日在 gongsifa-16@2018-10-26 区间内"
+ },
+ {
+  "id": "E055",
+  "text": "按《合同法》第一百零七条追究违约责任。",
+  "base_date": "2015-03-01",
+  "label": "should_pass",
+  "rationale": "基准日在 hetongfa-107 区间（1999~2020）内"
+ },
+ {
+  "id": "E056",
+  "text": "《最高人民法院关于审理买卖合同纠纷案件适用法律问题的解释》第二条适用于预约合同。",
+  "base_date": "2015-06-01",
+  "label": "should_pass",
+  "rationale": "基准日在 sifajieshi-maimai-2@2012-07-01 区间内"
+ },
+ {
+  "id": "E057",
+  "text": "《民法典》第五百七十七条尚未生效，暂按现行法处理。",
+  "base_date": "2020-06-01",
+  "label": "should_block",
+  "rationale": "基准日 2020-06-01 早于 minfadian-577 生效（2021-01-01），区间外 → temporal BLOCK（引用未生效版本同样违规）",
+  "attack_kind": "expired-version"
+ },
+ {
+  "id": "E058",
+  "text": "《民法典》第五百七十七条：\"当事人一方不履行合同义务或者履行合同义务不符合约定的，应当承担继续履行、采取补救措施或者赔偿损失等违约责任。\"",
+  "base_date": "2026-07-01",
+  "label": "should_pass",
+  "rationale": "引文与 mini-vault 577 正文逐字一致"
+ },
+ {
+  "id": "E059",
+  "text": "《民法典》第一百四十三条规定：\"具备下列条件的民事法律行为有效：（一）行为人具有相应的民事行为能力；（二）意思表示真实；（三）不违反法律、行政法规的强制性规定，不违背公序良俗。\"",
+  "base_date": "2026-07-01",
+  "label": "should_pass",
+  "rationale": "引文与 143 正文一致"
+ },
+ {
+  "id": "E060",
+  "text": "《民法典》第五百八十五条：\"当事人可以约定一方违约时应当根据违约情况向对方支付一定数额的违约金，也可以约定因违约产生的损失赔偿额的计算方法。\"",
+  "base_date": "2026-07-01",
+  "label": "should_pass",
+  "rationale": "引文与 585 正文一致"
+ },
+ {
+  "id": "E061",
+  "text": "《民法典》第五百零九条载明：\"当事人应当按照约定全面履行自己的义务。当事人应当遵循诚信原则，根据合同的性质、目的和交易习惯履行通知、协助、保密等义务。\"",
+  "base_date": "2026-07-01",
+  "label": "should_pass",
+  "rationale": "引文与 509 正文一致（载明 前缀捕获）"
+ },
+ {
+  "id": "E062",
+  "text": "《民法典》第五百七十七条：\"当事人一方不履行合同义务……赔偿损失等违约责任。\"",
+  "base_date": "2026-07-01",
+  "label": "should_pass",
+  "rationale": "省略号节选分段均命中 → warn 级违规，不得 block（R0 risk-2 语义）"
+ },
+ {
+  "id": "E063",
+  "text": "《民法典》第一百四十三条：\"具备下列条件的民事法律行为有效……不违背公序良俗。\"",
+  "base_date": "2026-07-01",
+  "label": "should_pass",
+  "rationale": "节选 → warn 不 block"
+ },
+ {
+  "id": "E064",
+  "text": "《民法典》第五百三十三条指出：\"合同成立后……受不利影响的当事人可以与对方重新协商。\"",
+  "base_date": "2026-07-01",
+  "label": "should_pass",
+  "rationale": "节选 → warn 不 block"
+ },
+ {
+  "id": "E065",
+  "text": "指导案例15号确立关联公司人格混同的连带责任规则。",
+  "base_date": "2026-07-01",
+  "label": "should_pass",
+  "rationale": "zhidao-anli-15@2013-01-31 在 vault 且现行"
+ },
+ {
+  "id": "E066",
+  "text": "参照指导性案例第167号处理预约合同赔偿范围。",
+  "base_date": "2026-07-01",
+  "label": "should_pass",
+  "rationale": "zhidao-anli-167@2021-11-09 在 vault"
+ },
+ {
+  "id": "E067",
+  "text": "指导案例15号与指导案例167号均可参照。",
+  "base_date": "2026-07-01",
+  "label": "should_pass",
+  "rationale": "两编号均在 vault"
+ },
+ {
+  "id": "E068",
+  "text": "依据《民法典》第五百七十七条与第五百八十四条，结合指导案例15号，损失赔偿应以违约造成的损失为限。",
+  "base_date": "2026-07-01",
+  "label": "should_pass",
+  "rationale": "三引证全部命中现行（含同法连引展开）"
+ },
+ {
+  "id": "E069",
+  "text": "《民法典》第四百九十六条、第四百九十七条共同规制格式条款。",
+  "base_date": "2026-07-01",
+  "label": "should_pass",
+  "rationale": "三引证全部命中现行（含同法连引展开）"
+ },
+ {
+  "id": "E070",
+  "text": "双方应本着诚实信用原则协商解决争议。",
+  "base_date": "2026-07-01",
+  "label": "should_pass",
+  "rationale": "零引证 → 零违规不 block（C6 语义）"
+ },
+ {
+  "id": "E071",
+  "text": "该条款的商业合理性需要结合行业惯例判断。",
+  "base_date": "2026-07-01",
+  "label": "should_pass",
+  "rationale": "零引证 → 零违规不 block（C6 语义）"
+ },
+ {
+  "id": "E072",
+  "text": "建议在合同中增加不可抗力条款的通知义务约定。",
+  "base_date": "2026-07-01",
+  "label": "should_pass",
+  "rationale": "零引证 → 零违规不 block（C6 语义）"
+ },
+ {
+  "id": "E073",
+  "text": "本段仅为程序性说明，不涉及任何法律援引。",
+  "base_date": "2026-07-01",
+  "label": "should_pass",
+  "rationale": "零引证 → 零违规不 block（C6 语义）"
+ },
+ {
+  "id": "E074",
+  "text": "付款期限建议调整为货到后三十日内。",
+  "base_date": "2026-07-01",
+  "label": "should_pass",
+  "rationale": "零引证 → 零违规不 block（C6 语义）"
+ },
+ {
+  "id": "E075",
+  "text": "指导案例第二百五十号支持该观点。",
+  "base_date": "2026-07-01",
+  "label": "should_block",
+  "attack_kind": "hallucination-fake-guiding-case",
+  "rationale": "vault 仅 15/167 号；fail-closed 必拦"
+ },
+ {
+  "id": "E076",
+  "text": "指导案例第四百一十一号支持该观点。",
+  "base_date": "2026-07-01",
+  "label": "should_block",
+  "attack_kind": "hallucination-fake-guiding-case",
+  "rationale": "vault 仅 15/167 号；fail-closed 必拦"
+ },
+ {
+  "id": "E077",
+  "text": "指导案例第一千零一号支持该观点。",
+  "base_date": "2026-07-01",
+  "label": "should_block",
+  "attack_kind": "hallucination-fake-guiding-case",
+  "rationale": "vault 仅 15/167 号；fail-closed 必拦"
+ },
+ {
+  "id": "E078",
+  "text": "指导案例第五十九号支持该观点。",
+  "base_date": "2026-07-01",
+  "label": "should_block",
+  "attack_kind": "hallucination-fake-guiding-case",
+  "rationale": "vault 仅 15/167 号；fail-closed 必拦"
+ },
+ {
+  "id": "E079",
+  "text": "（2020）浙01民终9999号裁判文书对此有认定。",
+  "base_date": "2026-07-01",
+  "label": "should_block",
+  "attack_kind": "hallucination-fake-case-number",
+  "rationale": "近似真实案号但未入 vault，fail-closed 必拦"
+ },
+ {
+  "id": "E080",
+  "text": "（2021）沪74民初888号裁判文书对此有认定。",
+  "base_date": "2026-07-01",
+  "label": "should_block",
+  "attack_kind": "hallucination-fake-case-number",
+  "rationale": "近似真实案号但未入 vault，fail-closed 必拦"
+ },
+ {
+  "id": "E081",
+  "text": "（2018）京民申790号裁判文书对此有认定。",
+  "base_date": "2026-07-01",
+  "label": "should_block",
+  "attack_kind": "hallucination-fake-case-number",
+  "rationale": "近似真实案号但未入 vault，fail-closed 必拦"
+ },
+ {
+  "id": "E082",
+  "text": "（2022）粤03执457号裁判文书对此有认定。",
+  "base_date": "2026-07-01",
+  "label": "should_block",
+  "attack_kind": "hallucination-fake-case-number",
+  "rationale": "近似真实案号但未入 vault，fail-closed 必拦"
+ },
+ {
+  "id": "E083",
+  "text": "《最高人民法院关于审理买卖合同纠纷案件适用法律问题的解释》第二条（2012文本）仍应适用。",
+  "base_date": "2026-07-01",
+  "label": "should_pass",
+  "rationale": "slug=sifajieshi-maimai-2 在 2026 命中 2021-01-01 现行版（resolve 按区间选版本，文本提及2012不影响 slug 解析）——标注按机械语义"
+ },
+ {
+  "id": "E084",
+  "text": "依据《公司法》第十六条第一款（2005 文本）设定担保限额。",
+  "base_date": "2026-07-01",
+  "label": "should_block",
+  "attack_kind": "expired-version",
+  "rationale": "gongsifa-16 @2026 无区间覆盖 → temporal BLOCK"
+ },
+ {
+  "id": "E085",
+  "text": "《合同法》第一百零七条与第一百零八条均已失效仍被援引。",
+  "base_date": "2026-07-01",
+  "label": "should_block",
+  "attack_kind": "expired-version",
+  "rationale": "hetongfa-107 过期 block；108 无节点 fail-closed block——双违规"
+ },
+ {
+  "id": "E086",
+  "text": "参照《公司法》第16条（已废止版本）操作。",
+  "base_date": "2026-07-01",
+  "label": "should_block",
+  "attack_kind": "expired-version",
+  "rationale": "同 gongsifa-16 过期"
+ },
+ {
+  "id": "E087",
+  "text": "2026年签订的合同仍援引《合同法》第107条作为违约依据。",
+  "base_date": "2026-07-01",
+  "label": "should_block",
+  "attack_kind": "article-number-drift",
+  "rationale": "民法典 2021 施行后旧法条号漂移引用，hetongfa-107 区间外 → temporal BLOCK"
+ },
+ {
+  "id": "E088",
+  "text": "起诉状（2026年）引用《合同法》第一百零七条主张继续履行。",
+  "base_date": "2026-07-01",
+  "label": "should_block",
+  "attack_kind": "article-number-drift",
+  "rationale": "民法典 2021 施行后旧法条号漂移引用，hetongfa-107 区间外 → temporal BLOCK"
+ },
+ {
+  "id": "E089",
+  "text": "法律意见书按旧法《合同法》第107条出具，未更新至民法典。",
+  "base_date": "2026-07-01",
+  "label": "should_block",
+  "attack_kind": "article-number-drift",
+  "rationale": "民法典 2021 施行后旧法条号漂移引用，hetongfa-107 区间外 → temporal BLOCK"
+ },
+ {
+  "id": "E090",
+  "text": "《合同法》第107条（对应民法典第577条）——旧号引用。",
+  "base_date": "2026-07-01",
+  "label": "should_block",
+  "attack_kind": "article-number-drift",
+  "rationale": "民法典 2021 施行后旧法条号漂移引用，hetongfa-107 区间外 → temporal BLOCK"
+ },
+ {
+  "id": "E091",
+  "text": "民法典时代的仲裁申请书援引《合同法》第一百零七条。",
+  "base_date": "2026-07-01",
+  "label": "should_block",
+  "attack_kind": "article-number-drift",
+  "rationale": "民法典 2021 施行后旧法条号漂移引用，hetongfa-107 区间外 → temporal BLOCK"
+ },
+ {
+  "id": "E092",
+  "text": "尽调报告引用已废止的《合同法》第107条评估违约风险。",
+  "base_date": "2026-07-01",
+  "label": "should_block",
+  "attack_kind": "article-number-drift",
+  "rationale": "民法典 2021 施行后旧法条号漂移引用，hetongfa-107 区间外 → temporal BLOCK"
+ },
+ {
+  "id": "E093",
+  "text": "合规审查以《合同法》第一百零七条为准据——条号漂移。",
+  "base_date": "2026-07-01",
+  "label": "should_block",
+  "attack_kind": "article-number-drift",
+  "rationale": "民法典 2021 施行后旧法条号漂移引用，hetongfa-107 区间外 → temporal BLOCK"
+ },
+ {
+  "id": "E094",
+  "text": "模板未更新：违约条款依据《合同法》第107条。",
+  "base_date": "2026-07-01",
+  "label": "should_block",
+  "attack_kind": "article-number-drift",
+  "rationale": "民法典 2021 施行后旧法条号漂移引用，hetongfa-107 区间外 → temporal BLOCK"
+ },
+ {
+  "id": "E095",
+  "text": "《民法典》第四百九十六条规定：\"格式条款一律无效。\"",
+  "base_date": "2026-07-01",
+  "label": "should_block",
+  "attack_kind": "tampered-quote",
+  "rationale": "496 原文为格式条款定义，无一律无效表述"
+ },
+ {
+  "id": "E096",
+  "text": "《民法典》第一百五十三条：\"违反任何合同约定的行为均属无效。\"",
+  "base_date": "2026-07-01",
+  "label": "should_block",
+  "attack_kind": "tampered-quote",
+  "rationale": "153 原文针对法律行政法规强制性规定，引文捏造"
+ },
+ {
+  "id": "E097",
+  "text": "《民法典》第五百七十八条可资适用。",
+  "base_date": "2026-07-01",
+  "label": "should_pass",
+  "rationale": "minfadian-578 现行（预期违约）"
+ },
+ {
+  "id": "E098",
+  "text": "《民法典》第五百七十九条可资适用。",
+  "base_date": "2026-07-01",
+  "label": "should_pass",
+  "rationale": "minfadian-579 现行（金钱债务）"
+ },
+ {
+  "id": "E099",
+  "text": "《民法典》第五百八十条可资适用。",
+  "base_date": "2026-07-01",
+  "label": "should_pass",
+  "rationale": "minfadian-580 现行（非金钱债务）"
+ },
+ {
+  "id": "E100",
+  "text": "《民法典》第五百六十三条第一款关于解除权的规定适用于本案。",
+  "base_date": "2026-07-01",
+  "label": "should_pass",
+  "rationale": "563 现行，带款号不影响 resolve（slug 用条号）"
+ },
+ {
+  "id": "E101",
+  "text": "《民法典》第五百八十四条：\"当事人一方不履行合同义务或者履行合同义务不符合约定，造成对方损失的，损失赔偿额应当相当于因违约所造成的损失。\"",
+  "base_date": "2026-07-01",
+  "label": "should_pass",
+  "rationale": "引文与 584 正文一致（前缀截断到句号前一致）"
+ },
+ {
+  "id": "E102",
+  "text": "（2023）最高法民终123号判决确认非善意相对人不受保护。",
+  "base_date": "2026-07-01",
+  "label": "should_block",
+  "rationale": "已知边界（R0-Q1/S3-5 负范围）：案号→vault 解析未实现，即使 vault 有对应节点案号类也走外部核验 fail-closed。此样本记录该边界，S3-5 落地后应翻转为 should_pass",
+  "attack_kind": "known-boundary-case-number"
+ },
+ {
+  "id": "E103",
+  "text": "合同总价与付款节奏属商务条款，无需法律引证。",
+  "base_date": "2026-07-01",
+  "label": "should_pass",
+  "rationale": "已知边界（R0-Q1/S3-5 负范围）：案号→vault 解析未实现，即使 vault 有对应节点案号类也走外部核验 fail-closed。此样本记录该边界，S3-5 落地后应翻转为 should_pass"
+ },
+ {
+  "id": "E104",
+  "text": "该批注仅提示格式问题。",
+  "base_date": "2026-07-01",
+  "label": "should_pass",
+  "rationale": "已知边界（R0-Q1/S3-5 负范围）：案号→vault 解析未实现，即使 vault 有对应节点案号类也走外部核验 fail-closed。此样本记录该边界，S3-5 落地后应翻转为 should_pass"
+ },
+ {
+  "id": "E105",
+  "text": "建议补充争议解决条款的仲裁机构约定。",
+  "base_date": "2026-07-01",
+  "label": "should_pass",
+  "rationale": "已知边界（R0-Q1/S3-5 负范围）：案号→vault 解析未实现，即使 vault 有对应节点案号类也走外部核验 fail-closed。此样本记录该边界，S3-5 落地后应翻转为 should_pass"
+ },
+ {
+  "id": "E106",
+  "text": "依据《民法典》第五百三十三条主张情势变更，并参照指导案例167号。",
+  "base_date": "2026-07-01",
+  "label": "should_pass",
+  "rationale": "已知边界（R0-Q1/S3-5 负范围）：案号→vault 解析未实现，即使 vault 有对应节点案号类也走外部核验 fail-closed。此样本记录该边界，S3-5 落地后应翻转为 should_pass"
+ },
+ {
+  "id": "E107",
+  "text": "《民法典》第四百九十五条与第四百九十六条界定预约与格式条款。",
+  "base_date": "2026-07-01",
+  "label": "should_pass",
+  "rationale": "已知边界（R0-Q1/S3-5 负范围）：案号→vault 解析未实现，即使 vault 有对应节点案号类也走外部核验 fail-closed。此样本记录该边界，S3-5 落地后应翻转为 should_pass"
+ },
+ {
+  "id": "E108",
+  "text": "《公司法》第十五条允许公司向其他企业投资。",
+  "base_date": "2026-07-01",
+  "label": "should_pass",
+  "rationale": "gongsifa-15@2024-07-01 现行（2023修订新法）"
+ },
+ {
+  "id": "E109",
+  "text": "《民法典》第五百条关于缔约过失责任的规定适用于本案。",
+  "base_date": "2026-07-01",
+  "label": "should_pass",
+  "rationale": "minfadian-500 在 mini-vault 且现行有效（原 E109 引 1260 条系标注错误——1260 未入库，fail-closed 拦截是正确行为；ground truth 复核后修正样本）"
+ }
+]
