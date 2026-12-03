@@ -37,7 +37,7 @@ node dist/lexctl.mjs vault check --dir <vault> [--json]
 node dist/lexctl.mjs cite check --file <文书> --base-date <YYYY-MM-DD> --vault <dir> [--json]
 node dist/lexctl.mjs cite extract --file <文书> [--json]
 ```
-`cite check` 输出每条违规的 rule（resolve/quote/temporal/external）、severity 与 offset；`cite extract` 只抽取不核查（法条/司法解释/案号/指导案例四类）。
+`cite check` 输出每条违规的 rule（quote/temporal/external；可解析性 miss 走外部核验归入 external，`resolve` 为预留未 emit 规则）、severity 与 offset；`cite extract` 只抽取不核查（法条/司法解释/案号/指导案例四类）。
 
 ### docx parse / docx redline / pdf extract — 文档工具
 ```bash
