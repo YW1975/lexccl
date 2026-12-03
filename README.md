@@ -2,6 +2,8 @@
 
 在 CCL agent 之上叠加法律专业能力：**核查门（法律的编译器）** + **图谱 vault（三层分级语料）** + 法律 skill 套件。
 
+- 架构设计：[docs/ARCHITECTURE.md](./docs/ARCHITECTURE.md)
+- 用户手册：[docs/USER-GUIDE.md](./docs/USER-GUIDE.md)
 - 更新日志：[CHANGELOG.md](./CHANGELOG.md)
 
 ## 快速上手
